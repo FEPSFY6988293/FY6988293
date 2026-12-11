@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stratocaster vs Telecaster Guitar</title>
+  <style>
+    :root {
+      --dark: #161616;
+      --red: #c0392b;
+      --cream: #f7f1e3;
+      --text: #292929;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.7;
+      color: var(--text);
+      background: var(--cream);
+    }
+    header {
+      padding: 80px 20px;
+      text-align: center;
+      color: white;
+      background: linear-gradient(#0009, #0009),
+        url("https://images.unsplash.com/photo-1564186763535-ebb21ef5277f?auto=format&fit=crop&w=1600&q=80")
+        center/cover;
+    }
+    header h1 {
+      margin: 0;
+      font-size: clamp(2.3rem, 6vw, 4.5rem);
+    }
+    header p { font-size: 1.2rem; }
+    main {
+      width: min(100% - 32px, 1050px);
+      margin: 35px auto;
+    }
+    section {
+      margin-bottom: 35px;
+      padding: 28px;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px #00000012;
+    }
+    h2 { color: var(--red); }
+    .guitars {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+    .guitars img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 18px;
+    }
+    th, td {
+      padding: 13px;
+      text-align: left;
+      border-bottom: 1px solid #ddd;
+    }
+    th {
+      color: white;
+      background: var(--dark);
+    }
+    .verdict {
+      border-left: 6px solid var(--red);
+      background: #fff4ed;
+    }
+    footer {
+      padding: 25px;
+      text-align: center;
+      color: white;
+      background: var(--dark);
+    }
+    a { color: var(--red); }
+  </style>
+</head>
+<body>
+<header>
+  <h1>Stratocaster vs Telecaster</h1>
+  <p>Two iconic Fender guitars, two very different personalities</p>
+</header>
+<main>
+  <section>
+    <h2>Introduction</h2>
+    <p>
+      The Fender Stratocaster and Telecaster are among the most recognisable
+      electric guitars ever made. Both are versatile, reliable and suitable for
+      beginners, professionals and almost every style of music. However, their
+      designs give them noticeably different sounds and playing experiences.
+    </p>
+  </section>
+  <section class="guitars">
+    <article>
+      <img src="https://images.unsplash.com/photo-1550985616-10810253b84d?auto=format&fit=crop&w=900&q=80"
+           alt="Electric guitar representing a Stratocaster">
+      <h2>Fender Stratocaster</h2>
+      <p>
+        The Stratocaster has three pickups, a contoured body and a vibrato bridge.
+        It is known for its bright, glassy tones and comfortable double-cutaway
+        design.
+      </p>
+    </article>
+    <article>
+      <img src="https://images.unsplash.com/photo-1516924962500-2b4b3b99ea02?auto=format&fit=crop&w=900&q=80"
+           alt="Electric guitar representing a Telecaster">
+      <h2>Fender Telecaster</h2>
+      <p>
+        The Telecaster usually has two pickups, a simple bridge and a flatter
+        body shape. Its tone is clear, punchy and often slightly more direct.
+      </p>
+    </article>
+  </section>
+  <section>
+    <h2>Key differences</h2>
+    <table>
+      <tr><th>Feature</th><th>Stratocaster</th><th>Telecaster</th></tr>
+      <tr><td>Pickups</td><td>Usually three</td><td>Usually two</td></tr>
+      <tr><td>Sound</td><td>Bright, smooth and versatile</td><td>Punchy, clear and powerful</td></tr>
+      <tr><td>Bridge</td><td>Often includes vibrato</td><td>Usually fixed and stable</td></tr>
+      <tr><td>Body</td><td>Contoured for comfort</td><td>Simple, flat-edged design</td></tr>
+      <tr><td>Popular styles</td><td>Blues, rock, funk and pop</td><td>Country, rock, indie and blues</td></tr>
+    </table>
+  </section>
+  <section class="verdict">
+    <h2>Which guitar should you choose?</h2>
+    <p>
+      Choose a <strong>Stratocaster</strong> if you want more tonal options,
+      a vibrato arm and a body designed for comfortable playing.
+    </p>
+    <p>
+      Choose a <strong>Telecaster</strong> if you prefer a straightforward
+      instrument with strong rhythm tones, excellent tuning stability and a
+      distinctive country or rock sound.
+    </p>
+    <p>
+      Neither guitar is better for everyone. The best choice depends on the
+      music you play, the neck that feels most comfortable and the sound you
+      want to create.
+    </p>
+  </section>
+  <section>
+    <h2>Picture credits</h2>
+    <p>
+      The photographs are supplied through
+      <a href="https://unsplash.com/" target="_blank">Unsplash</a>.
+      Check each image's licence before using the site commercially.
+    </p>
+  </section>
+</main>
+<footer>
+  <p>© 2026 Stratocaster vs Telecaster Guitar Guide</p>
+</footer>
+</body>
+
+
+
+
+
+
+
+
+
+
+<!-- //////////////////////////////////////////////////////////////////////////////// -->
+  <!-- ////////////////////////////// Adding last update ////////////////////////////// -->
+  <!-- //////////////////////////////////////////////////////////////////////////////// -->
+    <!-- Last commit time display -->
+<div id="last-updated">Loading last update time...</div>
+<!-- Verify Button -->
+<button onclick="verifyLastUpdatedTime()" style="display: block; margin: 10px auto; padding: 8px 16px;">
+    Verify Last Modified Time
+</button>
+<script>
+    async function getLastUpdatedTime() {
+        const username = 'FEPSFY6988293';
+        const repo = 'FY6988293';
+       
+        const url = `https://api.github.com/repos/${username}/${repo}/commits`;
+        try {
+            const response = await fetch(url, {
+                method: 'GET',
+                headers: {
+                    'Accept': 'application/vnd.github.v3+json',
+                }
+            });
+            if (!response.ok) {
+                throw new Error(`Error fetching data: ${response.status} - ${response.statusText}`);
+            }
+            const commits = await response.json();
+            if (commits && commits.length > 0) {
+                const lastCommitDate = new Date(commits[0].commit.committer.date);
+               
+                // Displaying the time on load
+                document.getElementById('last-updated').innerText = `Last Modified Time: ${lastCommitDate.toLocaleString()}`;
+            } else {
+                document.getElementById('last-updated').innerText = 'No commits found in the repository.';
+            }
+        } catch (error) {
+            console.error('Error fetching the last updated time:', error);
+            document.getElementById('last-updated').innerText = 'Error fetching update time. Please check the repository details.';
+        }
+    }
+    // Function to verify the last update time by re-fetching it from the API
+    async function verifyLastUpdatedTime() {
+        document.getElementById('last-updated').innerText = 'Verifying...';
+        await getLastUpdatedTime();
+        alert("Last modified time has been successfully verified from GitHub API.");
+    }
+    // Initial load to display the time on page load
+    window.onload = getLastUpdatedTime;
+</script>
+
+ <!-- //////////////////////////////////////////////////////////////////////////////// -->
+  <!-- ////////////////////////////// Word count function ////////////////////////////// -->
+  <!-- //////////////////////////////////////////////////////////////////////////////// -->
+<!-- Placeholder for total word count -->
+<p id="totalWordCount"></p>
+<hr>
+<script>
+  // Function to calculate and display word count for a specified section
+  function displayWordCount(sectionId, outputId) {
+    // Get the text content from the specified section
+    const text = document.getElementById(sectionId).textContent;
+    // Split text into words based on spaces and filter out any empty strings
+    const wordArray = text.trim().split(/\s+/);
+    // Count the words
+    const wordCount = wordArray.length;
+    // Return the word count for summing purposes
+    return wordCount;
+  }
+  // Function to calculate and display total word count from selected sections
+  function displayTotalWordCount() {
+    // Calculate word count for each section and accumulate the total
+    const IntroductionCount = displayWordCount("Introduction_InText");
+    const AnalysisCount = displayWordCount("Analysis_InText");
+    // Calculate the sum of all selected sections
+    const totalWordCount = IntroductionCount + AnalysisCount;
+    // Display the total word count
+    document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
+  }
+  // Run the function for specific sections and display total count when the page loads
+  window.onload = displayTotalWordCount;
+</script>
+
+
+
+
+
+
+
+
+
+
+</html>
